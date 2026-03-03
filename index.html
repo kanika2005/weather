@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="weather.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+</head>
+
+<body>
+
+    <div class="wrapper">
+
+        <h1>Weather App</h1>
+        <div class="tab-container">
+            <p class="tab" data-user-weather>Your Weather</p>
+            <p class="tab" data-search-weather>Search Weather</p>
+        </div>
+
+        <!-- this div will contain all windows -->
+        <div class="weather-container">
+
+
+            <!-- not found section  -->
+            
+
+            <!-- grant location container -->
+            <div class="sub-container grant-location-container">
+                <div class="simple-icon" aria-hidden="true">📍</div>
+                <p>Grant Location Access</p>
+                <p>Allow Access to get weather Information</p>
+                <button class="btn" data-grantAccess>Grant Access</button>
+            </div>
+
+            <!-- Search form -->
+            <form action="" class="from-container" data-search-form>
+                <input type="text" placeholder="Search for city ..." data-search-input>
+                <button class="btn" type="submit">
+                    🔍
+                </button>
+
+            </form>
+
+            <div class="recent-searches" data-recent-searches></div>
+
+            <div class="not-found">
+                <div class="not-found-img" aria-hidden="true">😕</div>
+
+                <p class="errMsg">
+                    City Not Found
+                </p>
+
+            </div>
+            <!-- loading screen container -->
+            <div class="sub-container loading-container">
+                <div class="loader-dot" aria-hidden="true"></div>
+                <p>loading</p>
+            </div>
+
+            <!-- show weather info -->
+            <div class="sub-container user-info-container">
+                
+                <!-- city name and flag -->
+                <div class="name">
+                    <p data-city-name></p>
+                    <img data-country-icon>
+
+                </div>
+
+                <!-- weather description -->
+                <p data-weather-Desc></p>
+                <!-- weather icon -->
+                <img data-weather-icon>
+                <!-- temprature -->
+                <p data-temp></p>
+
+                <div class="action-row">
+                    <div class="unit-toggle">
+                        <button class="btn unit-btn active" type="button" data-unit="metric">°C</button>
+                        <button class="btn unit-btn" type="button" data-unit="imperial">°F</button>
+                    </div>
+                    <button class="btn refresh-btn" type="button" data-refresh>Refresh</button>
+                </div>
+
+                <p class="updated-at" data-updated-at></p>
+
+                <!-- 3 cards parameters -->
+
+                <div class="parameter-container">
+                    <!-- card1 -->
+                    <div class="parameter">
+                        <div class="metric-icon" aria-hidden="true">💨</div>
+                        <p>wind speed</p>
+                        <p data-windspeed></p>
+                    </div>
+
+                    <!-- card2 -->
+                    <div class="parameter">
+                        <div class="metric-icon" aria-hidden="true">💧</div>
+                        <p>humidity</p>
+                        <p data-humidity></p>
+                    </div>
+                    <div class="parameter">
+                        <div class="metric-icon" aria-hidden="true">☁️</div>
+                        <p>clouds</p>
+                        <p data-clouds></p>
+                    </div>
+
+                    <div class="parameter">
+                        <div class="metric-icon" aria-hidden="true">🌡️</div>
+                        <p>feels like</p>
+                        <p data-feels-like></p>
+                    </div>
+
+                    <div class="parameter">
+                        <div class="metric-icon" aria-hidden="true">🧭</div>
+                        <p>pressure</p>
+                        <p data-pressure></p>
+                    </div>
+
+                    <div class="parameter">
+                        <div class="metric-icon" aria-hidden="true">👁️</div>
+                        <p>visibility</p>
+                        <p data-visibility></p>
+                    </div>
+
+                    
+
+                </div>
+                <div class="credits">
+                    <p>
+                        Made By Agam
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        
+    </div>
+
+
+
+    <script src="weather.js"></script>
+</body>
+
+</html>
